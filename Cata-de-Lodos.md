@@ -35,11 +35,12 @@ la longitud depende de lo profundidad a la que queramos llegar.
 Cortar el tubo en la medida deseada y después cortarlo longitudinalmente:
 en dos mitades iguales, por los dos extremos del diámetro.
 **FOTO**
+http://drive.google.com/uc?export=view&id=
 
 Utilizar la cinta americana para unir firmemente las dos mitades cortadas, 
 unir cada una de las dos mitades por fuera y por dentro, 
 y después poner cinta americana en los bordes de los dos extremos del tubo.
-**FOTO**
+![atar cinta amerciana](http://drive.google.com/uc?export=view&id=1Or20bUS7cKy7zzWKnEgBasx5LV_KR0Qo)
 
 Construir un golpeador que permita distribuir el gole en el tubo y amortiguarlo de manera que el tubo no se astille.
 ![golpeador](http://drive.google.com/uc?export=view&id=1EsuaK1SQJDt2jVSQGTclwzhERgyyqZP-)
@@ -51,33 +52,40 @@ empujar, presionar el tubo hacia abajo para que entre un poco en el lodo,
 una vez sujeto colocar la tabla gruesa sobre el tubo y golpearla con la maza
 para ir hundiendo el tubo en el lodo hasta que toque fondo 
 o quede dentro del lodo completamente.
+![](http://drive.google.com/uc?export=view&id=)
 
 Cavar con la pala alrededor del tubo hasta dejarlo a la vista en toda su longitud
 para que no se salga el lodo por el extremo inferior.
+![](http://drive.google.com/uc?export=view&id=)
 
 Marcar el tubo con una flecha en dirección de abajo a arriba para evitar confundir
 los dos extremos del tubo.
+![](http://drive.google.com/uc?export=view&id=)
 
 Sellar cada extremo del tubo con el fim transparente 
 y sujetar el film con la cinta americana.
+![](http://drive.google.com/uc?export=view&id=)
 
 ## 3º- Preparar bolsas con muestras
 
 Etiquetar bolsas con el nombre, lugar y fecha del sondeo, y el número de capa.
+![](http://drive.google.com/uc?export=view&id=)
 
 Con el tubo en posición horizontal cortar las dos cintas americanas laterales,
 y con las tijeras cortar el film de los extremos, 
 después cortar el lodo atravesándolo longitudinalmente con un trozo de sedal,
 separar las dos mitades.
+http://drive.google.com/uc?export=view&id=
 
 Colocar la cinta métrica o regla de forma que coincida el cero (0 cm.)
 con la parte superior del sondeo o la zona de superficie,
+http://drive.google.com/uc?export=view&id=
 y después con el cortador ir haciendo cortes en el lodo en capas de 1 cm. de anchura y
-en todo el medio círculo del lodo,
+en todo el medio círculo del lodo,http://drive.google.com/uc?export=view&id=
+
 
 Depositar cada capa en la bolsa que le corresponde por número de capa.
-
-
+http://drive.google.com/uc?export=view&id=
 
 ***
 
