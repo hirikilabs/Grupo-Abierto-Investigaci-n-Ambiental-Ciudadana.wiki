@@ -38,7 +38,8 @@ la longitud depende de lo profundidad a la que queramos llegar.
 
 Cortar el tubo en la medida deseada y después cortarlo longitudinalmente:
 en dos mitades iguales, por los dos extremos del diámetro.
-![](http://drive.google.com/uc?export=12xfK4ThFAew2gtwy7A6ykECqozeC_QEo)
+
+![cortar tubo](http://drive.google.com/uc?export=12xfK4ThFAew2gtwy7A6ykECqozeC_QEo)
 
 Utilizar la cinta americana para unir firmemente las dos mitades cortadas, 
 unir cada una de las dos mitades por fuera y por dentro, 
@@ -72,7 +73,7 @@ y sujetar el film con la cinta americana.
 ## 3º- Preparar bolsas con muestras
 
 Etiquetar bolsas con el nombre, lugar y fecha del sondeo, y el número de capa.
-![](http://drive.google.com/uc?export=view&id=)
+![Etiquetar bolsas](http://drive.google.com/uc?export=view&id=1qDWc8gJ3v9q7FLAV-DdDrdwOFAI7fZBZ)
 
 Con el tubo en posición horizontal cortar las dos cintas americanas laterales,
 y con las tijeras cortar el film de los extremos, 
