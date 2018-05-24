@@ -18,11 +18,15 @@ El taller lo hemos hecho en lodos de rios, por lo que no son tan blandos.
 * Mazo
 * Amortiguador de golpes
 
+![](http://drive.google.com/uc?export=view&id=15bAQnUdWgyQGCTWel_BKWdfmIHyd7KYs)
+
 # Vestimenta
 
 * Botas de agua altas
 * Mochila para tener las manos libres
 * Baston si el acceso es abrupto
+
+![](http://drive.google.com/uc?export=view&id=1isM0H-Xpxet0v8ax-_8L4XYPt1KARmsv)
 
 # Proceso desarrollo taller de catas: Cata lodos Urumea 3-5-18
 
