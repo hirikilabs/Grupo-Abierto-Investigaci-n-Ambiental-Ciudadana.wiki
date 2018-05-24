@@ -38,8 +38,7 @@ la longitud depende de lo profundidad a la que queramos llegar.
 
 Cortar el tubo en la medida deseada y después cortarlo longitudinalmente:
 en dos mitades iguales, por los dos extremos del diámetro.
-**FOTO**
-http://drive.google.com/uc?export=view&id=
+![](http://drive.google.com/uc?export=)
 
 Utilizar la cinta americana para unir firmemente las dos mitades cortadas, 
 unir cada una de las dos mitades por fuera y por dentro, 
