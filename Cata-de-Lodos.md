@@ -40,7 +40,7 @@ http://drive.google.com/uc?export=view&id=
 Utilizar la cinta americana para unir firmemente las dos mitades cortadas, 
 unir cada una de las dos mitades por fuera y por dentro, 
 y después poner cinta americana en los bordes de los dos extremos del tubo.
-![atar cinta amerciana](http://drive.google.com/uc?export=view&id=1Or20bUS7cKy7zzWKnEgBasx5LV_KR0Qo)
+![atar cinta amerciana](http://drive.google.com/uc?export=view&id=17n-llH-alZ69xRyG6Nl3-Zg8ugS-zCdg)
 
 Construir un golpeador que permita distribuir el gole en el tubo y amortiguarlo de manera que el tubo no se astille.
 ![golpeador](http://drive.google.com/uc?export=view&id=1EsuaK1SQJDt2jVSQGTclwzhERgyyqZP-)
