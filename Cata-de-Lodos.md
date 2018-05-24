@@ -34,15 +34,15 @@ la longitud depende de lo profundidad a la que queramos llegar.
 
 Cortar el tubo en la medida deseada y después cortarlo longitudinalmente:
 en dos mitades iguales, por los dos extremos del diámetro.
-FOTO
+**FOTO**
 
 Utilizar la cinta americana para unir firmemente las dos mitades cortadas, 
 unir cada una de las dos mitades por fuera y por dentro, 
 y después poner cinta americana en los bordes de los dos extremos del tubo.
-FOTO
+**FOTO**
 
-Construir un golpeador que permia distribuir el gole en el tubo y amortiguarlo de manera que el tubo no se astille.
-![golpeador](https://drive.google.com/drive/folders/1K5gk2nkPxXLR2Up369qlgwOWDeJTTG-g)
+Construir un golpeador que permita distribuir el gole en el tubo y amortiguarlo de manera que el tubo no se astille.
+![golpeador](http://drive.google.com/uc?export=view&id=1EsuaK1SQJDt2jVSQGTclwzhERgyyqZP-)
 
 ## 2º- Extraer lodo.
 
