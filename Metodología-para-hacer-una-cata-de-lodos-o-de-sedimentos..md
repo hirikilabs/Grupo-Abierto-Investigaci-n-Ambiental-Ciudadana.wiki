@@ -91,6 +91,39 @@ en todo el medio círculo del lodo,http://drive.google.com/uc?export=view&id=
 Depositar cada capa en la bolsa que le corresponde por número de capa.
 http://drive.google.com/uc?export=view&id=
 
+# Preparación de las muestras
+
+. Secar las muestras a 50 grados (hay que tener un horno) separadas en botes de porcelana una noche.
+. Tamizar en seco con un tamizador (ver imagen ilustrativa de tamizador: https://www.google.es/search?q=tamizador+laboratorio&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi09-u4zcfdAhWrdN8KHUS6CPAQ_AUICigB&biw=1422&bih=754#imgrc=8-1vGMOKLEdyOM: para eliminar partículas por encima de 1 mm. (en nuestro proyecto al ser un sedimento muy arenoso resulta complejo obterner material más pequeño por lo que lo ideal sería que fuera un tamizado infior a 63 micras según la investigadora, porque la proporción de metales aumenta en un grano más pequeño debido a que al parecer se adhiere mejor, esta circustancia se da más en lodos que en sedimentos).
+. Seleccionar 0,6 gramos de cada muestra 
+. Moler los 0,6 gramos en un mortero
+. Introducir en bolsitas separadas e identificarlas.
+. Enviar al laboratorio (explicar lab, explicar cómo se pide el análisis al laboratorio, explicar costes y referencias...)
+
+
+
+# Resultado del análisis
+
+Tablas del laboratorio
+
+# Tratamiento de los datos
+
+1.- Centrarnos en los agentes contaminantes que nos interesan
+2.- Buscar referencias naturales (son valores naturales de una zona de la geografíalocal con la que poder comparar los resultados). En nuestro caso no hemos identificado aún una referencia a nivel de Donostia, lo que nos ha proporcionado la investigadora es una referencia a nivel de toda la costa vasca.
+3.- Conocer el % de arena de cada muestra nos da una pista importante de si esta se acerca más a un lodo o a un sedimento. Estar más cerca de un lodo podría ser un indicador de que en caso de haber agentes contaminantes sea máyor la concentración en este tipo de muestra.
+4.- En este momento estamos en disposición de sacar el valor de enriquecimiento que es el resultado la concentración de la muestra entre el valor de referencia.
+5.- Comparar los datos con los sistemas de evaluación de contaminación locales, en este caso Azti 
+xxxxx
+
+# Nuestras conclusiones
+
+
+.- El valor de referencia no es un dato totalmente fiable según la investigadora por todo el espacio geografico que abarca.
+.- El lugar de la extración no es un lugar adecuado por no ser un sitio estable, lo que supone que la energia del agua genera mucho movimiento y no hay una acumulación pausada.
+
+Con estas dos cuestiones entre manos y siendo el resultado obtenido que los sedimentos están contaminados (poner valores) la investigadora nos informa de que no es especialmente llamativo el resultado en una zona urbana y nos invita a internatarlo en un lugar más paracido a una marisma.
+
+
 ***
 
 
